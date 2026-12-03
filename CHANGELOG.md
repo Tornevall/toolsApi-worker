@@ -1,3 +1,8 @@
+## 2026-12-03 - Dependency maintenance and vulnerability reporting
+
+- Add daily Dependabot checks for pip and github-actions with grouped security updates.
+- Document private vulnerability reporting in SECURITY.md. No runtime, dependency constraints or deployment workflows changed.
+
 ## 2026-10-25 - Preserve Windows worker configuration on reinstall
 
 - Eliminate the legacy CUDA-repair exception that could rewrite an existing Windows worker `.env` when service/credential state resembled an incomplete installation. Existing configuration is now immutable to the installer, and a SHA-256 check verifies unchanged bytes before the service starts.
